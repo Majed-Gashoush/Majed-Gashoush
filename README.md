@@ -1,16 +1,29 @@
-## Hi there 👋
+Hi, I'm Majed 👋
 
-<!--
-**Majed-Gashoush/Majed-Gashoush** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Developer | Backend Development
 
-Here are some ideas to get you started:
+I'm a final-year Information Technology student interested in software development and building practical solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm continuously improving my programming skills through structured learning and hands-on projects.
+
+💻 Technologies & Skills
+
+- Languages: C#, C++
+- Database: SQL
+- Core Concepts: Object-Oriented Programming, Data Structures, Problem Solving
+- Currently Learning: ASP.NET Core
+
+🎯 Interests
+
+- Backend Development
+- Software Engineering
+- Database Design
+- Building practical software solutions
+
+🤝 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/majed-gashoush-55153840b
+
+---
+
+Always learning, always building.
